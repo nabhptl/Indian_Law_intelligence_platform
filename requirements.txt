@@ -1,0 +1,12 @@
+sentence-transformers>=3.0
+torch
+pinecone>=5.0
+groq>=0.11
+pandas
+pdfplumber
+python-dotenv
+tqdm
+numpy
+streamlit
+plotly
+python-dotenv
